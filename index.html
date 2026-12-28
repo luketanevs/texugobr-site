@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TexugoBR Ranking</title>
+
+    <style>
+        :root {
+            color-scheme: dark;
+            --background: #0e1216;
+            --surface: #171e25;
+            --border: #2c3943;
+            --accent: #49c9af;
+            --text: #edf3f5;
+            --muted: #a5b4bf;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border);
+            padding: 20px 6%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .brand {
+            font-size: 22px;
+            font-weight: bold;
+            color: var(--accent);
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 24px;
+        }
+
+        .hero {
+            padding: 70px 0;
+        }
+
+        h1 {
+            font-size: clamp(42px, 7vw, 76px);
+            line-height: 1.1;
+            margin: 0 0 24px;
+        }
+
+        h1 span {
+            color: var(--accent);
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-top: 0;
+        }
+
+        h3 {
+            margin-top: 0;
+        }
+
+        p {
+            color: var(--muted);
+        }
+
+        .hero p {
+            max-width: 700px;
+            font-size: 19px;
+        }
+
+        section {
+            margin-bottom: 48px;
+        }
+
+        .button {
+            display: inline-block;
+            background: var(--accent);
+            color: #101716;
+            padding: 13px 24px;
+            font-weight: bold;
+            border-radius: 8px;
+            margin-top: 14px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit,
+                minmax(240px, 1fr)
+            );
+            gap: 18px;
+        }
+
+        .card, .legal {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 24px;
+        }
+
+        .card h3 {
+            color: var(--accent);
+        }
+
+        pre {
+            overflow-x: auto;
+            background: var(--background);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 18px;
+            color: var(--text);
+            font-size: 13px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            padding: 35px 24px;
+            border-top: 1px solid var(--border);
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 35px 0;
+            }
+
+            header {
+                padding: 16px 24px;
+            }
+
+            nav {
+                gap: 14px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="brand">🦡 TEXUGOBR</div>
+
+    <nav>
+        <a href="#rankings">Rankings</a>
+        <a href="#cadastro">Cadastro</a>
+        <a href="#privacidade">Privacidade</a>
+        <a href="#termos">Termos de uso</a>
+        <a href="#english">English</a>
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="hero">
+
+        <h1>TexugoBR <span>Ranking</span></h1>
+
+        <p>
+            Rankings da comunidade TexugoBR.
+            Acompanhe sua evolução, compare classificações
+            e participe de nossa comunidade de jogadores.
+        </p>
+
+        <a class="button"
+           href="https://discord.com/channels/1586479809331204232/1586489891187982406">
+            Abrir cadastro no Discord
+        </a>
+
+        <p>Disponível para membros da comunidade.</p>
+
+    </section>
+
+    <section id="rankings">
+
+        <h2>Nossos rankings</h2>
+
+        <div class="grid">
+
+            <article class="card">
+
+                <h3>Aion 2</h3>
+
+                <p>
+                    Ranking por classe e Combat Power,
+                    utilizando informações da API Kisk.
+                </p>
+
+                <p>
+                    Classificações separadas para
+                    Texugos e Visitantes.
+                </p>
+
+            </article>
+
+            <article class="card">
+
+                <h3>League of Legends</h3>
+
+                <p>
+                    Ranking comunitário organizado por
+                    elo, divisão e Premium Top 10.
+                </p>
+
+                <p>
+                    A integração com a API oficial da Riot
+                    está em desenvolvimento para consultar
+                    automaticamente elo, divisão e
+                    pontos de liga.
+                </p>
+
+            </article>
+
+            <article class="card">
+
+                <h3>Valorant</h3>
+
+                <p>
+                    Ranking organizado por elo,
+                    divisão e Premium Top 10.
+                </p>
+
+                <p>
+                    Atualmente utiliza os elos
+                    informados pelos participantes.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2>Visualização do ranking</h2>
+
+        <div class="card">
+
+            <h3>League of Legends</h3>
+
+            <pre>PREMIUM TOP 10
+
+01 — Jogador01    DIAM I    (85 PDL)
+02 — Jogador02    DIAM II   (40 PDL)
+03 — Jogador03    ESM I     (75 PDL)
+04 — Jogador04    PLAT II   (62 PDL)
+05 — Jogador05    PRATA IV  (67 PDL)</pre>
+
+            <p>
+                Exemplo ilustrativo com dados fictícios.
+                A consulta automática de PDL depende
+                da aprovação e integração da API Riot.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section id="cadastro">
+
+        <h2>Como participar</h2>
+
+        <div class="card">
+
+            <ol>
+                <li>Entre na comunidade TexugoBR.</li>
+                <li>Aceite as regras do servidor.</li>
+                <li>Conclua o cadastro de aniversário.</li>
+                <li>Selecione seus jogos no cadastro.</li>
+                <li>Preencha os formulários correspondentes.</li>
+                <li>Acompanhe os rankings no Discord.</li>
+            </ol>
+
+            <p>
+                Na futura integração Riot, o jogador
+                informará voluntariamente seu Riot ID
+                no formato Nick#TAG.
+            </p>
+
+            <p>
+                Os rankings de LoL e Valorant possuem
+                atualização programada em dias alternados.
+            </p>
+
+            <p>
+                Não solicitamos senhas ou credenciais
+                de contas Riot.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section id="privacidade" class="legal">
+
+        <h2>Política de Privacidade</h2>
+
+        <h3>Dados utilizados</h3>
+
+        <p>
+            O sistema utiliza identificadores do Discord,
+            apelidos, jogos selecionados e informações
+            de classificação fornecidas pelos membros.
+        </p>
+
+        <p>
+            Após a integração com a Riot Games,
+            o Riot ID será utilizado para identificar
+            a conta e consultar dados de classificação
+            através das APIs autorizadas.
+        </p>
+
+        <h3>Finalidade</h3>
+
+        <p>
+            As informações são utilizadas para organizar,
+            atualizar e publicar rankings da comunidade.
+        </p>
+
+        <h3>Armazenamento</h3>
+
+        <p>
+            Os registros são armazenados em um canal
+            administrativo do Discord. O processamento
+            ocorre através do GitHub Actions.
+        </p>
+
+        <p>
+            Os apelidos e classificações dos jogadores
+            são exibidos nos canais de ranking.
+        </p>
+
+        <h3>Correção e remoção</h3>
+
+        <p>
+            Os participantes podem solicitar a correção
+            ou remoção de seus dados de ranking entrando
+            em contato com a administração da TexugoBR
+            pelo Discord.
+        </p>
+
+        <h3>Serviços externos</h3>
+
+        <p>
+            Discord, GitHub e as APIs utilizadas possuem
+            suas próprias políticas de privacidade.
+        </p>
+
+        <p>
+            Esta página não solicita autenticação e
+            não utiliza cookies próprios de publicidade.
+        </p>
+
+    </section>
+
+    <section id="termos" class="legal">
+
+        <h2>Termos de Uso</h2>
+
+        <p>
+            O TexugoBR Ranking é uma ferramenta
+            independente de classificação comunitária.
+        </p>
+
+        <ul>
+
+            <li>
+                Os membros devem fornecer informações
+                corretas sobre suas próprias contas.
+            </li>
+
+            <li>
+                É proibida a falsificação de dados
+                ou manipulação de rankings.
+            </li>
+
+            <li>
+                Os rankings possuem finalidade
+                informativa e recreativa.
+            </li>
+
+            <li>
+                Os dados podem sofrer atrasos devido
+                à disponibilidade das APIs.
+            </li>
+
+            <li>
+                Não oferecemos apostas ou assistência
+                competitiva durante partidas.
+            </li>
+
+            <li>
+                Os membros podem solicitar a remoção
+                de seus dados do ranking.
+            </li>
+
+        </ul>
+
+        <p>
+            A participação na comunidade também está
+            sujeita às regras do servidor TexugoBR.
+        </p>
+
+    </section>
+
+    <section id="english" class="legal" lang="en">
+
+        <h2>English — Riot Developer Review</h2>
+
+        <h3>Product overview</h3>
+
+        <p>
+            TexugoBR Ranking is an independent Discord bot
+            developed for the Brazilian TexugoBR gaming
+            community.
+        </p>
+
+        <p>
+            The existing bot provides community
+            leaderboards organized by game and rank.
+        </p>
+
+        <p>
+            The current League of Legends leaderboard
+            uses self-reported ranks. Official Riot API
+            integration is being developed to automate
+            rank, division and League Points retrieval.
+        </p>
+
+        <h3>Planned API integration</h3>
+
+        <ul>
+            <li>
+                ACCOUNT-V1: retrieve a player's PUUID
+                from their voluntarily submitted Riot ID.
+            </li>
+
+            <li>
+                LEAGUE-V4: retrieve ranked Solo/Duo
+                classification and League Points.
+            </li>
+
+            <li>
+                Update community leaderboards every
+                48 hours through GitHub Actions.
+            </li>
+        </ul>
+
+        <h3>Privacy policy</h3>
+
+        <p>
+            The service processes Discord identifiers,
+            display names, registered games and ranking
+            information.
+        </p>
+
+        <p>
+            Riot IDs will be used for authorized
+            API requests once integration is available.
+        </p>
+
+        <p>
+            Registration records are stored in an
+            administrative Discord channel.
+            Community rankings are displayed in
+            dedicated leaderboard channels.
+        </p>
+
+        <p>
+            The service does not request Riot account
+            passwords or authentication credentials.
+        </p>
+
+        <p>
+            Players may request correction or removal
+            of ranking data by contacting the community
+            administrators.
+        </p>
+
+        <h3>Terms of service</h3>
+
+        <p>
+            Participants must provide accurate
+            information about their own accounts.
+            Impersonation and ranking manipulation
+            are prohibited.
+        </p>
+
+        <p>
+            The service is recreational and does not
+            provide real-time gameplay assistance,
+            betting or gambling.
+        </p>
+
+        <h3>Contact</h3>
+
+        <p>
+            The TexugoBR community administrators
+            can be contacted through Discord or
+            through the public website repository.
+        </p>
+
+        <a href="https://github.com/luketanevs/texugobr-site/issues">
+            Project inquiries
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <strong>🦡 TEXUGOBR RANKING</strong>
+
+    <p>
+        Projeto independente da comunidade TexugoBR.
+    </p>
+
+    <p lang="en">
+        TexugoBR Ranking isn't endorsed by Riot Games
+        and doesn't reflect the views or opinions of
+        Riot Games or anyone officially involved in
+        producing or managing Riot Games properties.
+        Riot Games, and all associated properties are
+        trademarks or registered trademarks of Riot Games, Inc.
+    </p>
+
+    <a href="#privacidade">Política de Privacidade</a>
+    |
+    <a href="#termos">Termos de Uso</a>
+    |
+    <a href="https://github.com/luketanevs/texugobr-site">
+        GitHub
+    </a>
+
+</footer>
+
+</body>
+</html>
