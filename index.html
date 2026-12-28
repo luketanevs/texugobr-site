@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>TexugoBR Ranking</title>
 
     <style>
@@ -106,14 +105,26 @@
             margin-bottom: 48px;
         }
 
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
         .button {
             display: inline-block;
             background: var(--accent);
             color: #101716;
             padding: 13px 24px;
             font-weight: bold;
+            border: 1px solid var(--accent);
             border-radius: 8px;
-            margin-top: 14px;
+        }
+
+        .button-secondary {
+            background: transparent;
+            color: var(--accent);
         }
 
         .grid {
@@ -203,12 +214,19 @@
             e participe de nossa comunidade de jogadores.
         </p>
 
-        <a class="button"
-           href="https://discord.com/channels/1586479809331204232/1586489891187982406">
-            Abrir cadastro no Discord
-        </a>
+        <div class="buttons">
 
-        <p>Disponível para membros da comunidade.</p>
+            <a class="button"
+               href="https://discord.gg/QSbk3mYPQa">
+                Entrar na comunidade
+            </a>
+
+            <a class="button button-secondary"
+               href="https://discord.com/channels/1586479809331204232/1586489891187982406">
+                Abrir cadastro
+            </a>
+
+        </div>
 
     </section>
 
@@ -305,11 +323,25 @@
         <div class="card">
 
             <ol>
-                <li>Entre na comunidade TexugoBR.</li>
+                <li>
+                    <a href="https://discord.gg/QSbk3mYPQa">
+                        Entre na comunidade TexugoBR.
+                    </a>
+                </li>
+
                 <li>Aceite as regras do servidor.</li>
+
                 <li>Conclua o cadastro de aniversário.</li>
-                <li>Selecione seus jogos no cadastro.</li>
+
+                <li>
+                    Selecione os jogos no
+                    <a href="https://discord.com/channels/1586479809331204232/1586489891187982406">
+                        canal de cadastro.
+                    </a>
+                </li>
+
                 <li>Preencha os formulários correspondentes.</li>
+
                 <li>Acompanhe os rankings no Discord.</li>
             </ol>
 
@@ -380,6 +412,10 @@
             em contato com a administração da TexugoBR
             pelo Discord.
         </p>
+
+        <a href="https://discord.gg/QSbk3mYPQa">
+            Contatar a comunidade pelo Discord
+        </a>
 
         <h3>Serviços externos</h3>
 
@@ -469,6 +505,29 @@
             rank, division and League Points retrieval.
         </p>
 
+        <h3>Access and testing</h3>
+
+        <p>
+            Riot reviewers can join our Discord community
+            using the permanent invitation below.
+            The registration system and existing rankings
+            are available in the community.
+        </p>
+
+        <div class="buttons">
+
+            <a class="button"
+               href="https://discord.gg/QSbk3mYPQa">
+                Join TexugoBR Discord
+            </a>
+
+            <a class="button button-secondary"
+               href="https://discord.com/channels/1586479809331204232/1586489891187982406">
+                Registration channel
+            </a>
+
+        </div>
+
         <h3>Planned API integration</h3>
 
         <ul>
@@ -542,6 +601,12 @@
             through the public website repository.
         </p>
 
+        <a href="https://discord.gg/QSbk3mYPQa">
+            Discord community
+        </a>
+
+        <br>
+
         <a href="https://github.com/luketanevs/texugobr-site/issues">
             Project inquiries
         </a>
@@ -571,9 +636,9 @@
     |
     <a href="#termos">Termos de Uso</a>
     |
-    <a href="https://github.com/luketanevs/texugobr-site">
-        GitHub
-    </a>
+    <a href="https://discord.gg/QSbk3mYPQa">Discord</a>
+    |
+    <a href="https://github.com/luketanevs/texugobr-site">GitHub</a>
 
 </footer>
 
